@@ -1,24 +1,24 @@
 class Tckt < Formula
   desc "Markdown task manager with terminal, web, and MCP interfaces"
   homepage "https://github.com/ut0s/homebrew-tckt"
-  version "0.1.4"
+  version "0.1.5"
   license "MIT"
 
   on_macos do
-    url "https://github.com/ut0s/homebrew-tckt/releases/download/v0.1.4/tckt-v0.1.4-macos-universal.tar.gz"
-    sha256 "38d0f4f532de7fd499366854fe700bef3cc3e615f10f393908212efcba5d1188"
+    url "https://github.com/ut0s/homebrew-tckt/releases/download/v0.1.5/tckt-v0.1.5-macos-universal.tar.gz"
+    sha256 "ad2e66a7edb639070b78fb081d30340fbe00a5e168408084d963da71e3fe298d"
     depends_on macos: :sonoma
     depends_on "ut0s/tckt/pppp@0.1.2"
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/ut0s/homebrew-tckt/releases/download/v0.1.4/tckt-v0.1.4-linux-x86_64-musl.tar.gz"
-      sha256 "efc639a10e0b58941f817b6d569314196c07e99552e4c073c156d6962ecbb77d"
+      url "https://github.com/ut0s/homebrew-tckt/releases/download/v0.1.5/tckt-v0.1.5-linux-x86_64-musl.tar.gz"
+      sha256 "aaee3ac1a80db535c7aae4ca7929ed713697a85ea475eadc95b9e00d998ddb11"
     end
     on_arm do
-      url "https://github.com/ut0s/homebrew-tckt/releases/download/v0.1.4/tckt-v0.1.4-linux-aarch64-musl.tar.gz"
-      sha256 "3cb073fa0a7d4a26056bbb3ab2a20a739fe75f400425b2b7130b3cb69748fb91"
+      url "https://github.com/ut0s/homebrew-tckt/releases/download/v0.1.5/tckt-v0.1.5-linux-aarch64-musl.tar.gz"
+      sha256 "6e88e14eb5fbb6259654217be6be8aad20e167e8600d292a2f3fabe1831b1114"
     end
   end
 
@@ -46,7 +46,8 @@ class Tckt < Formula
       Run tckt init in a project directory, then tckt web to open the UI.
       Optional shared server: brew services start ut0s/tckt/tckt
       Port 4317 must be free; stop other tckt services first.
-      After upgrades, restart the server with brew services restart ut0s/tckt/tckt.
+      To upgrade tckt and restart the registered server:
+        brew upgrade ut0s/tckt/tckt && #{OS.mac? ? "tckt service restart" : "brew services restart ut0s/tckt/tckt"}
     EOS
   end
 

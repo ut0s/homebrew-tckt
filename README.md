@@ -14,6 +14,9 @@ tckt web
 ```
 
 CLI: `tckt --help`; terminal UI: `tckt`; MCP: `tckt mcp --all-projects`.
+Agent plugins: `tckt plugin install codex`, `tckt plugin install claude`, or `tckt plugin install antigravity`.
+Install the corresponding host CLI first. The Codex plugin also requires Python 3.9 or later.
+After upgrading tckt, rerun the plugin install command and open a new host session.
 For an optional login server, use `brew services start ut0s/tckt/tckt`.
 On Linux, Homebrew service management requires systemd.
 On macOS, stop a pre-existing `tckt service install` with `tckt service uninstall` first.
