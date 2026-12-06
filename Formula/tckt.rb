@@ -1,24 +1,24 @@
 class Tckt < Formula
   desc "Markdown task manager with terminal, web, and MCP interfaces"
   homepage "https://github.com/ut0s/homebrew-tckt"
-  version "0.1.5"
+  version "0.1.6"
   license "MIT"
 
   on_macos do
-    url "https://github.com/ut0s/homebrew-tckt/releases/download/v0.1.5/tckt-v0.1.5-macos-universal.tar.gz"
-    sha256 "ad2e66a7edb639070b78fb081d30340fbe00a5e168408084d963da71e3fe298d"
+    url "https://github.com/ut0s/homebrew-tckt/releases/download/v0.1.6/tckt-v0.1.6-macos-universal.tar.gz"
+    sha256 "8f3fbb8c709b5c72b165bf74978bfdc12c2f5d492015777fc40cdc610802ae6d"
     depends_on macos: :sonoma
     depends_on "ut0s/tckt/pppp@0.1.2"
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/ut0s/homebrew-tckt/releases/download/v0.1.5/tckt-v0.1.5-linux-x86_64-musl.tar.gz"
-      sha256 "aaee3ac1a80db535c7aae4ca7929ed713697a85ea475eadc95b9e00d998ddb11"
+      url "https://github.com/ut0s/homebrew-tckt/releases/download/v0.1.6/tckt-v0.1.6-linux-x86_64-musl.tar.gz"
+      sha256 "78d8ba485d145bb54302a6289033922a12980366bb6fb0d5dc17398ec42197d9"
     end
     on_arm do
-      url "https://github.com/ut0s/homebrew-tckt/releases/download/v0.1.5/tckt-v0.1.5-linux-aarch64-musl.tar.gz"
-      sha256 "6e88e14eb5fbb6259654217be6be8aad20e167e8600d292a2f3fabe1831b1114"
+      url "https://github.com/ut0s/homebrew-tckt/releases/download/v0.1.6/tckt-v0.1.6-linux-aarch64-musl.tar.gz"
+      sha256 "91ab3c49762c99bea2ea56e1ad5581200637db943bc00ea02ef0dfeaaccedfb2"
     end
   end
 
