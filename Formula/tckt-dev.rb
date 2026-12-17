@@ -1,26 +1,26 @@
 class TcktDev < Formula
   desc "Markdown task manager with terminal, web, and MCP interfaces"
   homepage "https://github.com/ut0s/homebrew-tckt"
-  version "20261214002809"
+  version "20261217230858"
   license "MIT"
 
   conflicts_with "ut0s/tckt/tckt", because: "both install the tckt command"
 
   on_macos do
-    url "https://github.com/ut0s/homebrew-tckt/releases/download/v0.1.6-dev.20261214002809/tckt-v0.1.6-macos-universal.tar.gz"
-    sha256 "5dd3d478f3593898ddf17ed7e7aac1ceee1b9d565aa437485c3c1de910679d11"
+    url "https://github.com/ut0s/homebrew-tckt/releases/download/v0.1.7-dev.20261217230858/tckt-v0.1.7-macos-universal.tar.gz"
+    sha256 "79d57c0d1543cd10ff6437c836c3d1a0ecb99c34a04eb5b56b58945b0cfb3ec1"
     depends_on macos: :sonoma
     depends_on "ut0s/tckt/pppp@0.1.2"
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/ut0s/homebrew-tckt/releases/download/v0.1.6-dev.20261214002809/tckt-v0.1.6-linux-x86_64-musl.tar.gz"
-      sha256 "c061979dacef9666c9decd68a4d118ac33fa3fa29c996aa300266be2d4a588d0"
+      url "https://github.com/ut0s/homebrew-tckt/releases/download/v0.1.7-dev.20261217230858/tckt-v0.1.7-linux-x86_64-musl.tar.gz"
+      sha256 "ae9fc33abb79d85b2d39e816de73435860abcd3a89aa99091946b8a49559c674"
     end
     on_arm do
-      url "https://github.com/ut0s/homebrew-tckt/releases/download/v0.1.6-dev.20261214002809/tckt-v0.1.6-linux-aarch64-musl.tar.gz"
-      sha256 "e6631432fbf4243cfdcf592b85c0f070ca4b40dee2f171778fd092fc13e0474d"
+      url "https://github.com/ut0s/homebrew-tckt/releases/download/v0.1.7-dev.20261217230858/tckt-v0.1.7-linux-aarch64-musl.tar.gz"
+      sha256 "51cea7ff3362cc4017fe1e93fd614a0966c006c609b633e1b8057f70993901e1"
     end
   end
 
@@ -56,7 +56,7 @@ class TcktDev < Formula
   test do
     ENV["TCKT_DATA_DIR"] = testpath/"data"
     ENV["TCKT_CONFIG_DIR"] = testpath/"config"
-    assert_equal "tckt 0.1.6", shell_output("#{bin}/tckt --version").strip
+    assert_equal "tckt 0.1.7", shell_output("#{bin}/tckt --version").strip
     system bin/"tckt", "init"
     system bin/"tckt", "add", "Homebrew smoke test"
     assert_match "Homebrew smoke test", shell_output("#{bin}/tckt --json list")
