@@ -1,26 +1,26 @@
 class TcktDev < Formula
   desc "Markdown task manager with terminal, web, and MCP interfaces"
   homepage "https://github.com/ut0s/homebrew-tckt"
-  version "20261220014019"
+  version "20261224120504"
   license "MIT"
 
   conflicts_with "ut0s/tckt/tckt", because: "both install the tckt command"
 
   on_macos do
-    url "https://github.com/ut0s/homebrew-tckt/releases/download/v0.1.8-dev.20261220014019/tckt-v0.1.8-macos-universal.tar.gz"
-    sha256 "899420c7b19d7b0a9bb9c2f5df242e7429491631025d90c01a64d22f860f8477"
+    url "https://github.com/ut0s/homebrew-tckt/releases/download/v0.1.8-dev.20261224120504/tckt-v0.1.8-macos-universal.tar.gz"
+    sha256 "37af75bfadb1df06688350fab237b57464c05d4dd42830fe445bf145ca047630"
     depends_on macos: :sonoma
     depends_on "ut0s/tckt/pppp@0.1.2"
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/ut0s/homebrew-tckt/releases/download/v0.1.8-dev.20261220014019/tckt-v0.1.8-linux-x86_64-musl.tar.gz"
-      sha256 "22bbc24f0bbfeb454d336d1ad2c69a22dbcbedc5717d402fbe64d78f8d58182b"
+      url "https://github.com/ut0s/homebrew-tckt/releases/download/v0.1.8-dev.20261224120504/tckt-v0.1.8-linux-x86_64-musl.tar.gz"
+      sha256 "c48be426064f12ea3231dce8ec089f13a3cf67001cf0025da536609d61a59bc5"
     end
     on_arm do
-      url "https://github.com/ut0s/homebrew-tckt/releases/download/v0.1.8-dev.20261220014019/tckt-v0.1.8-linux-aarch64-musl.tar.gz"
-      sha256 "77cd6f66a8743666f51f9239aa17f067c5ba232e90d313bcfc8db2b25904697e"
+      url "https://github.com/ut0s/homebrew-tckt/releases/download/v0.1.8-dev.20261224120504/tckt-v0.1.8-linux-aarch64-musl.tar.gz"
+      sha256 "03c50e28a01af2799c739658847735bea93efa1e68f804f2ee4fd8056adc6801"
     end
   end
 
