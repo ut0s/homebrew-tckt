@@ -28,5 +28,5 @@ On Linux, Homebrew service management requires systemd.
 On macOS, stop a pre-existing `tckt service install` with `tckt service uninstall` first.
 Projects, configuration, and task files are preserved on uninstall.
 
-On macOS, the formulas install PipoPapo 0.1.2 for audio notifications.
+On macOS, the formulas install PipoPapo 0.1.3 for audio notifications.
 On Linux, install PipoPapo separately and make `pppp` available on the server's PATH.
